@@ -1,0 +1,37 @@
+body{
+  background-color: #121e49 ;
+}
+.card {
+  width: 350px;
+  padding: 25px;
+  margin: 50px auto;
+  border-radius: 15px;
+  background-color: #202e60;
+  text-align: center;
+}
+h1{
+  color: white;
+
+}
+.first{
+  color:#9a5ac7 ;
+  font-family: 'Times New Roman', Times, serif;
+}
+.para{
+  color: #e0d5e7;
+}
+span{
+  color: white;
+}
+p{
+   color:#9a5ac7 ;
+}
+button{
+  color: black;
+  background-color: #9a5ac7;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 20px;
+cursor: pointer;
+}
